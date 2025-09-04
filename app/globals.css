@@ -1,0 +1,8 @@
+@tailwind base;@tailwind components;@tailwind utilities;
+.container{max-width:72rem;margin:0 auto;padding:0 1rem}
+.card{background:#fff;border:1px solid #e2e8f0;border-radius:1rem;padding:1.25rem}
+.h2{font-size:1.25rem;font-weight:700;color:#0b3b82;margin-bottom:.5rem}
+.btn{display:inline-flex;align-items:center;gap:.5rem;border:1px solid #0b3b82;background:#0b3b82;color:#fff;border-radius:999px;padding:.5rem 1rem}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:.75rem} input,textarea,select{width:100%;border:1px solid #cbd5e1;border-radius:.5rem;padding:.5rem .75rem}
+.alert{padding:.5rem .75rem;border-radius:.5rem;border:1px solid #cbd5e1}
+.alert-ok{background:#ecfdf5;border-color:#a7f3d0;color:#065f46}
